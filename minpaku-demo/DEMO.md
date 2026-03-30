@@ -15,7 +15,7 @@ sc --role operator
 show all properties
 show all listings
 prepare a listing draft for Unit B
-publish the latest approved listing
+publish the latest listing draft
 confirm booking BK-1001 after payment verified
 ```
 

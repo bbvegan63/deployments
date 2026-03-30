@@ -25,5 +25,5 @@ sc-admin review
 ## Demo point
 
 - `super-landlord` records landlord intent
-- `sc-admin review` is the framework approval step
+- `sc-admin review` is the framework commit step
 - Minpaku listing operations happen later in `minpaku-demo`

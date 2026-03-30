@@ -112,14 +112,14 @@ sc-admin review
 Back in operator:
 
 ```text
-publish the latest approved listing
+publish the latest listing draft
 show all listings
 ```
 
 Say:
 
 - "The operator prepares the listing draft inside the Minpaku domain."
-- "`sc-admin review` commits the staged record into simply-connect."
+- "The listing draft can be acted on immediately in Minpaku; `sc-admin review` still commits the staged record into simply-connect."
 - "The actual publish action is domain-owned by the Minpaku operator."
 
 Point at:

@@ -26,7 +26,7 @@ Fastest proven prompts:
 - `show all properties`
 - `show all listings`
 - `prepare a listing draft for Unit B`
-- `publish the latest approved listing`
+- `publish the latest listing draft`
 - `show bookings needing payment confirmation`
 - `confirm booking <booking-id> after payment verified`
 
@@ -130,7 +130,7 @@ sc-admin review
 Back in `sc --role operator`:
 
 ```text
-publish the latest approved listing
+publish the latest listing draft
 ```
 
 Then verify:
@@ -214,7 +214,7 @@ Mark Unit B unavailable for Minpaku.
 show all properties
 show all listings
 prepare a listing draft for Unit B
-publish the latest approved listing
+publish the latest listing draft
 ```
 
 ## Optional domain approval example
