@@ -39,7 +39,7 @@ payment_intents = load_json(payment_intents_path)
 kept_properties = [
     prop
     for prop in properties
-    if str(prop.get("hostId") or "") != "host-sla-demo-1"
+    if not str(prop.get("hostId") or "").startswith("host-sla-")
 ]
 kept_property_ids = {str(prop.get("id") or "") for prop in kept_properties}
 
@@ -78,6 +78,17 @@ dump_json(payment_intents_path, kept_payment_intents)
     "_No Minpaku handoffs on file. Use `sc` to mark a property available or unavailable for Minpaku, then approve it with `sc-admin review`._\n",
     encoding="utf-8",
 )
+
+(root / "super-landlord-demo" / "context" / "properties.md").write_text(
+    "# Properties\n\n"
+    "## 12 Harbour View Road, Unit A & B\n\n"
+    "- Owner: Andrew Chan\n"
+    "- Type: Residential duplex\n"
+    "- Unit A: 3-bedroom upper floor\n"
+    "- Unit B: 2-bedroom lower floor\n"
+    "- Shared utilities: Water, electricity (metered separately), building insurance\n",
+    encoding="utf-8",
+)
 PY
 
 rm -f "$MINPAKU_DEMO"/staging/* "$MINPAKU_DEMO"/data/sessions/* 2>/dev/null || true
@@ -89,11 +100,13 @@ echo
 echo "Backend files restored to demo baseline:"
 echo "  - 5 base properties"
 echo "  - 0 listings"
+echo "  - no super-landlord demo properties (host-sla-*)"
 echo "  - no demo guest bookings or payment intents"
 echo
 echo "Demo deployments restored to clean context:"
 echo "  - minpaku-demo/context/listing_publications.md reset"
 echo "  - super-landlord-demo/context/minpaku_handoffs.md reset"
+echo "  - super-landlord-demo/context/properties.md reset"
 echo "  - staging and session files removed"
 echo
 echo "If the localhost Minpaku backend is already running, restart it now:"

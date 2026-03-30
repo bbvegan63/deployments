@@ -21,12 +21,12 @@ For this profile, the primary intake path is **document ingestion**, not AIOS tr
 ### Typical workflow
 
 ```bash
-# 1. Ingest utility bills
-sc-admin ingest water-bill-march.pdf       # → staging (utilities)
-sc-admin ingest electricity-bill-q1.jpg   # → staging (utilities)
-sc-admin ingest maintenance-invoice.txt   # → staging (debit_notes)
+# 1. Ingest utility bills into staging
+sc ingest water-bill-march.pdf            # → staging (utilities)
+sc ingest electricity-bill-q1.jpg         # → staging (utilities)
+sc ingest maintenance-invoice.txt         # → staging (debit_notes)
 
-# 2. Review and approve
+# 2. Framework review and approve
 sc-admin review                           # → commit to context/
 
 # 3. Generate debit notes
