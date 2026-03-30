@@ -78,6 +78,12 @@ Use deterministic handling for stable landlord workflows such as:
 
 If no deterministic handler confidently matches, fall back to the normal Super-Landlord operator assistant. That fallback should stay grounded in the landlord domain, role, context, and tools rather than behaving like a general-purpose assistant.
 
+For local bill ingestion without an API key:
+- Install local ingestion extras from the engine repo: `pip install -e '.[local-ingest]'`
+- Set `SC_DOCUMENT_PARSER=docling`
+
+This is the recommended default for Super-Landlord when ingesting JPG/PNG utility bills.
+
 ---
 
 ## Document Ingestion Workflow
@@ -95,6 +101,14 @@ show all properties                     → active working set includes pending 
 sc-admin review                         → commit → context/utilities.md
 sc → "generate debit note for Unit 2A"  → debit note draft
 ```
+
+If you are ingesting image bills such as `.jpg` or `.png`, prefer:
+
+```bash
+export SC_DOCUMENT_PARSER=docling
+```
+
+The `claude` parser also works, but image ingestion on that path requires `ANTHROPIC_API_KEY`.
 
 ---
 

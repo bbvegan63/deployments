@@ -97,17 +97,21 @@ find "$MINPAKU_DEMO" "$SUPER_DEMO" -type d -name '__pycache__' -prune -exec rm -
 
 echo "Reset complete."
 echo
-echo "Backend files restored to demo baseline:"
+echo "Backend files restored to demo seed baseline:"
 echo "  - 5 base properties"
 echo "  - 0 listings"
 echo "  - no super-landlord demo properties (host-sla-*)"
 echo "  - no demo guest bookings or payment intents"
 echo
-echo "Demo deployments restored to clean context:"
+echo "Demo seed overlays restored on canonical deployments:"
 echo "  - minpaku-demo/context/listing_publications.md reset"
 echo "  - super-landlord-demo/context/minpaku_handoffs.md reset"
 echo "  - super-landlord-demo/context/properties.md reset"
 echo "  - staging and session files removed"
+echo
+echo "Canonical domain behavior should be synced from simply-connect-domains when needed:"
+echo "  cd $ROOT"
+echo "  ./sync_from_canonical.sh --include-demo"
 echo
 echo "If the localhost Minpaku backend is already running, restart it now:"
 echo "  cd $MINPAKU_REPO"

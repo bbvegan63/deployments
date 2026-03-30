@@ -20,18 +20,18 @@
   "extensions": ["minpaku"],
   "starter_prompts": {
     "operator": [
-      "Prepare a Minpaku listing draft for Harbour Centre, Hung Hom.",
-      "Publish the latest approved Minpaku listing draft.",
-      "Update the latest published listing with a new nightly price and max guests.",
-      "Unlist the latest published property.",
-      "Review bookings for prop-1 and tell me whether any are ready for operator confirmation after payment verification."
+      "Show all properties.",
+      "Show all listings.",
+      "Prepare a listing draft for Unit B.",
+      "Publish the latest listing draft.",
+      "Show bookings needing payment confirmation."
     ],
     "host": [
-      "Prepare a Minpaku listing draft for Harbour Centre, Hung Hom.",
-      "Publish the latest approved Minpaku listing draft.",
-      "Update the latest published listing with a new nightly price and max guests.",
-      "Unlist the latest published property.",
-      "Review bookings for prop-1 and tell me whether any are ready for operator confirmation after payment verification."
+      "Show all properties.",
+      "Show all listings.",
+      "Prepare a listing draft for Unit B.",
+      "Publish the latest listing draft.",
+      "Show bookings needing payment confirmation."
     ]
   },
   "roles": {

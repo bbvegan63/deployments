@@ -17,8 +17,8 @@ python src/main.py
 
 Then use:
 
-- `super-landlord-demo` for landlord intent
-- `minpaku-demo` for operator inventory, listings, and booking confirmation
+- `super-landlord-demo` as the landlord demo overlay
+- `minpaku-demo` as the operator demo overlay
 
 Fastest proven prompts:
 
@@ -64,8 +64,9 @@ source .venv/bin/activate
 
 This demo shows the intended split:
 
-- `super-landlord-demo` owns landlord intent and framework review
-- `minpaku-demo` owns operator actions and live listing management
+- the demo overlays sit on top of the canonical domain behavior
+- `super-landlord-demo` shows landlord intent plus framework commit
+- `minpaku-demo` shows operator actions and live listing management
 
 ## Step 1: Landlord makes a property available
 
@@ -88,8 +89,8 @@ sc-admin review
 
 Expected:
 
-- the handoff is committed to `context/minpaku_handoffs.md`
-- the property is posted to the localhost Minpaku backend
+- the property is posted to the localhost Minpaku backend immediately
+- `sc-admin review` commits the staged handoff to `context/minpaku_handoffs.md`
 
 ## Step 2: Minpaku operator sees inventory before listing
 
@@ -119,15 +120,9 @@ In the same `sc --role operator` session:
 prepare a listing draft for Unit B
 ```
 
-In the current clean demo baseline, this prepares successfully without extra follow-up.
+In the current clean demo baseline, this creates the live draft listing immediately and also stages the simply-connect record.
 
-Approve the draft:
-
-```bash
-sc-admin review
-```
-
-Back in `sc --role operator`:
+Back in the same `sc --role operator` session:
 
 ```text
 publish the latest listing draft
@@ -143,6 +138,7 @@ Expected:
 
 - one live listing for Unit B
 - successful output should include a `Listing ID`
+- `sc-admin review` is still available later if you want to commit the staged listing record into simply-connect context
 
 ## Step 4: Show property vs listing distinction
 
@@ -181,8 +177,9 @@ sc-admin review
 
 Expected:
 
-- the localhost Minpaku property is removed via the downstream sync
+- the localhost Minpaku property is removed immediately via the downstream sync
 - the downstream sync also deletes any live listings attached to that property
+- `sc-admin review` commits the staged withdrawal/handoff record into simply-connect context
 
 ## Step 6: Minpaku operator confirms removal
 
@@ -217,7 +214,7 @@ prepare a listing draft for Unit B
 publish the latest listing draft
 ```
 
-## Optional domain approval example
+## Optional domain action example
 
 Still in `minpaku-demo`:
 
@@ -231,7 +228,7 @@ Expected:
 - the first prompt shows any live `PENDING` or `HOLD` bookings that still need operator action
 - the operator confirms the booking live in Minpaku
 - the booking status changes to `CONFIRMED`
-- this is separate from `sc-admin review`, which is only the framework approval path
+- this is separate from `sc-admin review`, which is only the framework commit path
 
 If you want to seed a provisional demo booking first, create one against localhost:
 

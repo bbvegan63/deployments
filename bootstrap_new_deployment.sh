@@ -20,7 +20,8 @@ What it does:
   1. Creates the target deployment directory
   2. Runs sc-admin init from the installed simply-connect engine
   3. Adds a reference .env.example if one does not already exist
-  4. Prints next steps
+  4. Reminds you how to sync template-managed files from simply-connect-domains
+  5. Prints next steps
 EOF
 }
 
@@ -100,11 +101,13 @@ echo
 echo "Bootstrap complete."
 echo
 echo "Recommended next steps:"
-echo "  1. Edit $TARGET_DIR/.env (or copy from $ENV_EXAMPLE)"
-echo "  2. Run framework intake/review if you have seed files:"
+echo "  1. Sync canonical template-managed files if this deployment will track simply-connect-domains:"
+echo "     $SCRIPT_DIR/sync_from_canonical.sh"
+echo "  2. Edit $TARGET_DIR/.env (or copy from $ENV_EXAMPLE)"
+echo "  3. Run framework intake/review if you have seed files:"
 echo "     $SC_ADMIN_BIN --data-dir $TARGET_DIR intake"
 echo "     $SC_ADMIN_BIN --data-dir $TARGET_DIR review"
-echo "  3. Start the domain session:"
+echo "  4. Start the domain session:"
 echo "     $WORKSPACE_ROOT/simply-connect/.venv/bin/sc --data-dir $TARGET_DIR --role operator"
 echo
 echo "For Minpaku-like domains, verify live config with:"

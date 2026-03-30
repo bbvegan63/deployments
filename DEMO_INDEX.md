@@ -1,6 +1,6 @@
 # Demo Index
 
-This is the top-level map for the fresh demo deployments.
+This is the top-level map for the demo overlays and walkthroughs layered onto the domain deployments.
 
 ## Shared setup
 
@@ -12,16 +12,19 @@ Global presenter talk track:
 
 Reset helper:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/reset_demo_state.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/reset_demo_state.sh)
+  - Restores the demo seed baseline on the demo deployment folders and the local Minpaku backend.
 
 Booking seed helper:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/seed_demo_booking.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/seed_demo_booking.sh)
 
 Deployment bootstrap helper:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/bootstrap_new_deployment.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/bootstrap_new_deployment.sh)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/sync_from_canonical.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/sync_from_canonical.sh)
+  - Use `sync_from_canonical.sh` to refresh template-managed files from [/Users/andrew/backup/work/simply-connect-workspace/simply-connect-domains](/Users/andrew/backup/work/simply-connect-workspace/simply-connect-domains).
 
 ## Minpaku
 
-Deployment:
+Demo deployment overlay:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo)
 
 Quick guide:
@@ -40,7 +43,7 @@ sc --role operator
 
 ## Super-Landlord
 
-Deployment:
+Demo deployment overlay:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo)
 
 Quick guide:
@@ -59,7 +62,7 @@ sc
 
 ## Legal Contracts
 
-Deployment:
+Demo deployment overlay:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo)
 
 Quick guide:
@@ -81,7 +84,7 @@ sc --role reviewer
 
 ## Decision Pack
 
-Deployment:
+Demo deployment overlay:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo)
 
 Best for:
@@ -122,4 +125,11 @@ Then edit the generated `.env` or `.env.example` in the target deployment and st
 
 ```bash
 /Users/andrew/backup/work/simply-connect-workspace/simply-connect/.venv/bin/sc --data-dir /path/to/deployments/minpaku --role operator
+```
+
+If you want that deployment to track the canonical domain templates afterward:
+
+```bash
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments
+./sync_from_canonical.sh
 ```
