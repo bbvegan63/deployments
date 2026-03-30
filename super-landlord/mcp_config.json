@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "simply-connect": {
+      "command": "python",
+      "args": [
+        "-m",
+        "simply_connect.mcp_server"
+      ],
+      "cwd": "/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord",
+      "env": {
+        "PYTHONPATH": "/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord",
+        "SC_SESSION_ROLE": "operator",
+        "MINPAKU_API_URL": "http://localhost:8000",
+        "MINPAKU_API_KEY": "f89036079e9a341a912ad5b4cfa95673cd029224e92f21307178a5c4d1b05cdc",
+        "SC_DOCUMENT_PARSER": "docling"
+      }
+    }
+  }
+}

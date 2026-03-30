@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "simply-connect": {
+      "command": "python",
+      "args": [
+        "-m",
+        "simply_connect.mcp_server"
+      ],
+      "cwd": "/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku",
+      "env": {
+        "PYTHONPATH": "/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku",
+        "SC_SESSION_ROLE": "host",
+        "MINPAKU_API_URL": "http://164.90.151.217:8000",
+        "MINPAKU_API_KEY": "f89036079e9a341a912ad5b4cfa95673cd029224e92f21307178a5c4d1b05cdc"
+      }
+    }
+  }
+}

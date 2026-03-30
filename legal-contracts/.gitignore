@@ -1,0 +1,7 @@
+context
+staging
+data
+__pycache__/
+*.py[cod]
+*.tmp
+.env
