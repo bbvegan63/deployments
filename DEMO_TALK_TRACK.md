@@ -5,8 +5,8 @@
 Say:
 
 - "This demo shows the split between framework governance and domain operations."
-- "`super-landlord-demo` is the landlord demo overlay where landlord intent is captured and framework state is committed."
-- "`minpaku-demo` is where the downstream operator manages live inventory, listings, and booking confirmation."
+- "`super-landlord` is where landlord intent is captured and framework state is committed."
+- "`minpaku` is where the downstream operator manages live inventory, listings, and booking confirmation."
 
 ## Reset
 
@@ -20,7 +20,7 @@ cd /Users/andrew/backup/work/simply-connect-workspace/deployments
 
 Say:
 
-- "I’m resetting the demo overlays and the localhost Minpaku backend to a known baseline."
+- "I’m resetting the canonical deployments and the localhost Minpaku backend to a known demo baseline."
 - "I’m also seeding one booking that will later need operator confirmation."
 
 ## Start Backend
@@ -38,10 +38,10 @@ Say:
 
 ## Landlord Intent
 
-Run in `super-landlord-demo`:
+Run in `super-landlord`:
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord
 sc
 ```
 
@@ -70,10 +70,10 @@ Point at:
 
 ## Inventory Before Listing
 
-Run in `minpaku-demo`:
+Run in `minpaku`:
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku
 sc --role operator
 ```
 
@@ -148,7 +148,7 @@ Point at:
 
 ## Withdrawal
 
-Go back to `super-landlord-demo`:
+Go back to `super-landlord`:
 
 ```text
 Mark Unit B unavailable for Minpaku.
@@ -160,7 +160,7 @@ Then:
 sc-admin review
 ```
 
-Back in `minpaku-demo`:
+Back in `minpaku`:
 
 ```text
 show all properties

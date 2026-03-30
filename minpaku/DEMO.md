@@ -5,7 +5,7 @@ Use this deployment as the downstream operator surface.
 ## Start
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku
 sc --role operator
 ```
 
@@ -23,4 +23,4 @@ confirm booking BK-1001 after payment verified
 
 - properties are inventory
 - listings are operator-managed publications
-- booking confirmation is a domain approval handled by the operator
+- booking confirmation is a domain action handled by the operator

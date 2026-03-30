@@ -5,7 +5,7 @@ Use this deployment as the landlord-intent surface.
 ## Start
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord
 sc
 ```
 
@@ -26,4 +26,4 @@ sc-admin review
 
 - `super-landlord` records landlord intent
 - `sc-admin review` is the framework commit step
-- Minpaku listing operations happen later in `minpaku-demo`
+- Minpaku listing operations happen later in `minpaku`

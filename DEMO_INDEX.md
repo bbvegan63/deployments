@@ -1,6 +1,6 @@
 # Demo Index
 
-This is the top-level map for the demo overlays and walkthroughs layered onto the domain deployments.
+This is the top-level map for the demo walkthroughs running against the canonical domain deployments.
 
 ## Shared setup
 
@@ -12,7 +12,7 @@ Global presenter talk track:
 
 Reset helper:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/reset_demo_state.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/reset_demo_state.sh)
-  - Restores the demo seed baseline on the demo deployment folders and the local Minpaku backend.
+  - Restores the demo seed baseline on the canonical deployment folders and the local Minpaku backend.
 
 Booking seed helper:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/seed_demo_booking.sh](/Users/andrew/backup/work/simply-connect-workspace/deployments/seed_demo_booking.sh)
@@ -24,11 +24,11 @@ Deployment bootstrap helper:
 
 ## Minpaku
 
-Demo deployment overlay:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo)
+Deployment:
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku)
 
 Quick guide:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo/DEMO.md)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku/DEMO.md)
 
 Best for:
 - property vs listing distinction
@@ -37,17 +37,17 @@ Best for:
 
 Start with:
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku
 sc --role operator
 ```
 
 ## Super-Landlord
 
-Demo deployment overlay:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo)
+Deployment:
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord)
 
 Quick guide:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo/DEMO.md)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord/DEMO.md)
 
 Best for:
 - landlord intent capture
@@ -56,17 +56,17 @@ Best for:
 
 Start with:
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord
 sc
 ```
 
 ## Legal Contracts
 
-Demo deployment overlay:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo)
+Deployment:
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts)
 
 Quick guide:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo/DEMO.md)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts/DEMO.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts/DEMO.md)
 
 Talk track:
 - [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts/DEMO_TALK_TRACK.md](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts/DEMO_TALK_TRACK.md)
@@ -78,14 +78,14 @@ Best for:
 
 Start with:
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts
 sc --role reviewer
 ```
 
 ## Decision Pack
 
-Demo deployment overlay:
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo)
+Deployment:
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack](/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack)
 
 Best for:
 - multi-role decision workflow
@@ -94,22 +94,22 @@ Best for:
 
 Start with:
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack
 sc --role reviewer
 ```
 
 ## Suggested demo order
 
-1. `super-landlord-demo`
+1. `super-landlord`
 Shows landlord intent and framework review.
 
-2. `minpaku-demo`
+2. `minpaku`
 Shows downstream operator inventory, listing lifecycle, and booking confirmation.
 
-3. `legal-contracts-demo`
+3. `legal-contracts`
 Shows context-first, role-specific reasoning without a live external system.
 
-4. `decision-pack-demo`
+4. `decision-pack`
 Shows the same framework/domain split in a multi-stakeholder decision workflow.
 
 ## New deployment setup

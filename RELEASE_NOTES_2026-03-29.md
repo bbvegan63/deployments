@@ -33,12 +33,12 @@ This pass completed the framework/domain boundary cleanup, promoted production-w
 
 ## Demo packaging
 
-Fresh demo deployments were created and documented:
+Fresh demo-ready deployment baselines were created and documented:
 
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo)
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo)
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts-demo)
-- [/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo](/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack-demo)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku](/Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord](/Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts](/Users/andrew/backup/work/simply-connect-workspace/deployments/legal-contracts)
+- [/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack](/Users/andrew/backup/work/simply-connect-workspace/deployments/decision-pack)
 
 Shared helpers and guides:
 

@@ -17,8 +17,8 @@ python src/main.py
 
 Then use:
 
-- `super-landlord-demo` as the landlord demo overlay
-- `minpaku-demo` as the operator demo overlay
+- `super-landlord` for landlord intent
+- `minpaku` for operator inventory, listings, and booking confirmation
 
 Fastest proven prompts:
 
@@ -65,13 +65,13 @@ source .venv/bin/activate
 This demo shows the intended split:
 
 - the demo overlays sit on top of the canonical domain behavior
-- `super-landlord-demo` shows landlord intent plus framework commit
-- `minpaku-demo` shows operator actions and live listing management
+- `super-landlord` shows landlord intent plus framework commit
+- `minpaku` shows operator actions and live listing management
 
 ## Step 1: Landlord makes a property available
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord
 sc
 ```
 
@@ -95,7 +95,7 @@ Expected:
 ## Step 2: Minpaku operator sees inventory before listing
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku
 sc --role operator
 ```
 
@@ -156,10 +156,10 @@ Narration:
 
 ## Step 5: Landlord withdraws availability
 
-Return to `super-landlord-demo`:
+Return to `super-landlord`:
 
 ```bash
-cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord-demo
+cd /Users/andrew/backup/work/simply-connect-workspace/deployments/super-landlord
 sc
 ```
 
@@ -183,7 +183,7 @@ Expected:
 
 ## Step 6: Minpaku operator confirms removal
 
-Back in `minpaku-demo`:
+Back in `minpaku`:
 
 ```text
 show all properties
@@ -216,7 +216,7 @@ publish the latest listing draft
 
 ## Optional domain action example
 
-Still in `minpaku-demo`:
+Still in `minpaku`:
 
 ```text
 show bookings needing payment confirmation

@@ -10,6 +10,6 @@ response="$(curl -sf -X POST "$BASE_URL/ucp/bookings/create" \
 echo "$response"
 echo
 echo "Next:"
-echo "  cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku-demo"
+echo "  cd /Users/andrew/backup/work/simply-connect-workspace/deployments/minpaku"
 echo "  sc --role operator"
 echo "  show bookings needing payment confirmation"
