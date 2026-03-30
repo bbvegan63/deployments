@@ -111,7 +111,7 @@ echo "  - staging and session files removed"
 echo
 echo "Canonical domain behavior should be synced from simply-connect-domains when needed:"
 echo "  cd $ROOT"
-echo "  ./sync_from_canonical.sh --include-demo"
+echo "  ./sync_from_canonical.sh"
 echo
 echo "If the localhost Minpaku backend is already running, restart it now:"
 echo "  cd $MINPAKU_REPO"
