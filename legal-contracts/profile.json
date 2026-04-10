@@ -17,7 +17,8 @@
     "strategy.md":      {"category": "compliance",  "description": "Patent strategy and IP protection priorities"},
     "current-data.md":  {"category": "contracts",   "description": "Active contracts, pipeline, pending deals"}
   },
-  "extensions": [],
+  "extensions": ["legal-contracts"],
+  "capture_roles": ["operator", "counsel", "reviewer", "compliance", "business"],
   "starter_prompts": {
     "operator": [
       "Review Contract-PDF-Samples/contract1_hardware_supplier_agreement.md for high-risk clauses.",
